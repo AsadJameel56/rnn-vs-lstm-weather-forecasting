@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RNN vs LSTM — Lahore Next-Day Temperature Forecast</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>RNN vs LSTM: Lahore Next-Day Temperature Forecast</h1>
+  <p class="subtitle">Both models were implemented from scratch in NumPy (no deep-learning
+  framework) and trained on daily Lahore weather collected from the Open-Meteo archive.
+  This page runs the <strong>actual trained weights</strong> live in your browser —
+  pick a real held-out test example and compare the RNN, the LSTM and what really happened.</p>
+  <p class="byline">Asad Jameel · Roll No SU92-BSCSM-F23-722 · Section 7B ·
+  Deep Learning (CAI601310), Superior University Lahore</p>
+</header>
+
+<section class="card">
+  <h2>Held-out test results</h2>
+  <p id="test-period" class="muted"></p>
+  <table id="metrics-table">
+    <thead><tr><th>Model</th><th>MAE (°C)</th><th>RMSE (°C)</th><th>R²</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <p class="muted">MAE is the primary metric: on average, predictions miss the next day's
+  maximum temperature by this many degrees. Persistence = "tomorrow will be like today".</p>
+</section>
+
+<section class="card">
+  <h2>Try a real test example</h2>
+  <label for="preset-select">Choose a target date from the held-out test year:</label>
+  <select id="preset-select"></select>
+  <div id="prediction-cards" class="cards"></div>
+  <h3>The 14 input days the models see</h3>
+  <div class="table-wrap">
+    <table id="input-table">
+      <thead><tr><th>Date</th><th>Max temp (°C)</th><th>Min temp (°C)</th>
+      <th>Precipitation (mm)</th><th>Max wind (km/h)</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <p class="muted">Inference runs entirely in JavaScript (app.js) using the exported
+  weights in model_data.js — the same weights saved in models/*.npz in the repository.
+  JavaScript predictions were verified against the Python implementation.</p>
+</section>
+
+<footer>
+  <p>Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0),
+  collected with the script in <code>src/collect_data.py</code>.
+  Source code, dataset, weights and report are in the project repository.</p>
+</footer>
+
+<script src="model_data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
