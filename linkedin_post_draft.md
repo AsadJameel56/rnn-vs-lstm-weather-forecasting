@@ -1,7 +1,7 @@
 # LinkedIn Post Draft
 
 **Attach image:** `results/linkedin_project_image.png` (1200×627)
-**Before posting:** the GitHub repo URL is already filled in (add the Vercel demo URL too once deployed); replace
+**Before posting:** the GitHub repo and Vercel demo URLs are already filled in; replace
 `[INSTRUCTOR TAG]` with the instructor's tagged LinkedIn profile. Confirm the instructor's
 correct profile first. Keep the post visibility Public.
 
@@ -30,7 +30,8 @@ RNN. Honest finding: on sudden large-change days both models struggle equally, a
 even finished slightly behind the simple persistence baseline on the test year. Beating
 "tomorrow = today" is harder than it looks!
 
-🔗 Project (code, dataset, trained weights + live demo): https://github.com/AsadJameel56/rnn-vs-lstm-weather-forecasting
+🔗 Project (code, dataset, trained weights): https://github.com/AsadJameel56/rnn-vs-lstm-weather-forecasting
+▶️ Live demo (both models run in your browser): https://rnn-vs-lstm-weather-forecasting.vercel.app
 
 Thank you to my instructor [INSTRUCTOR TAG] for the guidance.
 

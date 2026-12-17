@@ -195,9 +195,9 @@ By size of the actual day-to-day change:
 
 | Actual change | Days | RNN | LSTM | Persistence |
 |---|---|---|---|---|
-| small change |delta| < 1 C | 192 | 0.68 | 0.61 | 0.46 |
-| moderate change 1-3 C | 145 | 1.66 | 1.52 | 1.78 |
-| large change |delta| >= 3 C | 40 | 4.17 | 4.18 | 4.57 |
+| small change (under 1 °C) | 192 | 0.68 | 0.61 | 0.46 |
+| moderate change (1–3 °C) | 145 | 1.66 | 1.52 | 1.78 |
+| large change (3 °C or more) | 40 | 4.17 | 4.18 | 4.57 |
 
 - Both models struggle most on **large-change days** (|Δ| ≥ 3 °C, 40 test
   days): MAE rises to 4.17 °C (RNN) and 4.18 °C (LSTM), versus
@@ -287,13 +287,10 @@ By size of the actual day-to-day change:
 
 ## 8. Project Links
 
-> ⚠️ Replace every placeholder below with the real public URL before LMS submission —
-> no placeholders may remain (this was the one gap in the Part A README).
-
 - **GitHub Repository:** https://github.com/AsadJameel56/rnn-vs-lstm-weather-forecasting
-- **Live Demo (Vercel):** [ADD VERCEL DEMO URL]
+- **Live Demo (Vercel):** https://rnn-vs-lstm-weather-forecasting.vercel.app
 - **Presentation Video (YouTube):** [ADD YOUTUBE VIDEO URL]
-- **Project Report:** [ADD REPORT LINK — e.g. report/report.pdf in this repo]
+- **Project Report:** https://github.com/AsadJameel56/rnn-vs-lstm-weather-forecasting/blob/main/report/report.pdf
 
 ## Attribution
 
