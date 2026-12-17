@@ -1,0 +1,77 @@
+{
+  "task": "Predict next-day maximum temperature (degC) in Lahore from previous 14 days",
+  "seed": 42,
+  "hidden_dim": 32,
+  "batch_size": 32,
+  "learning_rate": 0.003,
+  "optimiser": "Adam (hand-implemented), beta1=0.9, beta2=0.999",
+  "gradient_clipping_global_norm": 1.0,
+  "max_epochs": 200,
+  "early_stopping": "patience 25 on validation MSE, best checkpoint restored",
+  "window_days": 14,
+  "features": [
+    "tmax_c",
+    "tmin_c",
+    "precip_log1p",
+    "wind_max_kmh",
+    "doy_sin",
+    "doy_cos"
+  ],
+  "feature_mean": [
+    29.93952569169961,
+    18.183173348390742,
+    0.4100231655885926,
+    14.098814229249012,
+    0.0,
+    0.0
+  ],
+  "feature_std": [
+    7.688708316356868,
+    7.848409138874577,
+    0.8178770473850999,
+    5.424460333488357,
+    1.0,
+    1.0
+  ],
+  "target_mean": 0.008020477815699664,
+  "target_std": 1.751111610424401,
+  "splits": {
+    "train": {
+      "n_sequences": 1758,
+      "target_date_min": "2020-01-15",
+      "target_date_max": "2024-11-06"
+    },
+    "val": {
+      "n_sequences": 377,
+      "target_date_min": "2024-11-07",
+      "target_date_max": "2025-11-18"
+    },
+    "test": {
+      "n_sequences": 377,
+      "target_date_min": "2025-11-19",
+      "target_date_max": "2026-11-30"
+    }
+  },
+  "models": {
+    "rnn": {
+      "model": "rnn",
+      "parameters": 1281,
+      "epochs_run": 36,
+      "best_epoch": 11,
+      "best_val_mse_standardised": 1.0706444394127816,
+      "best_val_mae_c": 1.267006050427422,
+      "final_train_mse_standardised": 0.7671705958981349,
+      "training_seconds": 3.4
+    },
+    "lstm": {
+      "model": "lstm",
+      "parameters": 5025,
+      "epochs_run": 37,
+      "best_epoch": 12,
+      "best_val_mse_standardised": 1.0733093099542659,
+      "best_val_mae_c": 1.2506813404861234,
+      "final_train_mse_standardised": 0.786488579152113,
+      "training_seconds": 14.8
+    }
+  }
+}
