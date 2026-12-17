@@ -1,0 +1,72 @@
+{
+  "window_days": 14,
+  "features": [
+    "tmax_c",
+    "tmin_c",
+    "precip_log1p",
+    "wind_max_kmh",
+    "doy_sin",
+    "doy_cos"
+  ],
+  "scaled_features": [
+    "tmax_c",
+    "tmin_c",
+    "precip_log1p",
+    "wind_max_kmh"
+  ],
+  "feature_mean": [
+    29.93952569169961,
+    18.183173348390742,
+    0.4100231655885926,
+    14.098814229249012,
+    0.0,
+    0.0
+  ],
+  "feature_std": [
+    7.688708316356868,
+    7.848409138874577,
+    0.8178770473850999,
+    5.424460333488357,
+    1.0,
+    1.0
+  ],
+  "target": "delta_tmax_c = tmax[target] - tmax[last input day]",
+  "target_mean": 0.008020477815699664,
+  "target_std": 1.751111610424401,
+  "scaler_fit": "train period only",
+  "split_rule": "chronological by target date, approx 70/15/15, identical for both models",
+  "cleaning": {
+    "raw_rows": 2526,
+    "duplicate_dates_removed": 0,
+    "missing_calendar_days_inserted": 0,
+    "missing_values_before_fill": {
+      "tmax_c": 0,
+      "tmin_c": 0,
+      "precipitation_mm": 0,
+      "wind_max_kmh": 0
+    },
+    "missing_values_after_fill": 0,
+    "clean_rows": 2526,
+    "date_min": "2020-01-01",
+    "date_max": "2026-11-30"
+  },
+  "splits": {
+    "train": {
+      "n_sequences": 1758,
+      "target_date_min": "2020-01-15",
+      "target_date_max": "2024-11-06"
+    },
+    "val": {
+      "n_sequences": 377,
+      "target_date_min": "2024-11-07",
+      "target_date_max": "2025-11-18"
+    },
+    "test": {
+      "n_sequences": 377,
+      "target_date_min": "2025-11-19",
+      "target_date_max": "2026-11-30"
+    }
+  },
+  "train_daily_rows_for_scaler": 1771,
+  "train_daily_date_max": "2024-11-05"
+}
