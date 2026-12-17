@@ -1,0 +1,31 @@
+{
+  "source": "Open-Meteo Historical Weather API (archive, ERA5-based)",
+  "api_url": "https://archive-api.open-meteo.com/v1/archive",
+  "request_url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.5497&longitude=74.3436&start_date=2020-01-01&end_date=2026-11-30&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum%2Cwind_speed_10m_max&timezone=Asia%2FKarachi",
+  "query_parameters": {
+    "latitude": 31.5497,
+    "longitude": 74.3436,
+    "start_date": "2020-01-01",
+    "end_date": "2026-11-30",
+    "daily": "temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max",
+    "timezone": "Asia/Karachi"
+  },
+  "retrieval_date": "2026-12-17",
+  "requested_start_date": "2020-01-01",
+  "requested_end_date": "2026-11-30",
+  "returned_start_date": "2020-01-01",
+  "returned_end_date": "2026-11-30",
+  "returned_rows": 2526,
+  "api_latitude": 31.528997,
+  "api_longitude": 74.38995,
+  "api_timezone": "Asia/Karachi",
+  "daily_units": {
+    "time": "iso8601",
+    "temperature_2m_max": "\u00b0C",
+    "temperature_2m_min": "\u00b0C",
+    "precipitation_sum": "mm",
+    "wind_speed_10m_max": "km/h"
+  },
+  "attribution": "Weather data by Open-Meteo.com (CC BY 4.0)",
+  "collection_method": "Scripted collection: this script queried the public Open-Meteo archive API for Lahore coordinates and saved the response as CSV. These are reanalysis/model-based archive values, not readings from a personal weather station."
+}
